@@ -10,7 +10,7 @@ replace github.com/ezoic/redis/extra/rediscmd/v8 => ../../extra/rediscmd
 
 require (
 	github.com/ezoic/redis/extra/redisotel/v8 v8.11.5
-	github.com/ezoic/redis v8.11.5
+	github.com/ezoic/redis v0.0.0
 	github.com/uptrace/opentelemetry-go-extra/otelplay v0.1.10
 	go.opentelemetry.io/otel v1.5.0
 	go.opentelemetry.io/otel/exporters/jaeger v1.5.0 // indirect

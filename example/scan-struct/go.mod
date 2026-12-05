@@ -6,5 +6,5 @@ replace github.com/ezoic/redis => ../..
 
 require (
 	github.com/davecgh/go-spew v1.1.1
-	github.com/ezoic/redis v8.11.5
+	github.com/ezoic/redis v0.0.0
 )
